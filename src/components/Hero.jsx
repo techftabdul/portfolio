@@ -19,22 +19,21 @@ export default function Hero() {
             For Creators & Businesses
           </div>
           <h1 className="text-5xl md:text-7xl lg:text-[5rem] font-bold tracking-tighter leading-[1.05] text-gray-900 dark:text-white">
-            I build high<span className="text-gray-400 dark:text-gray-600" aria-hidden="true">-</span>converting websites.
+            I build websites that turn visitors into paying clients<span className="text-gray-400 dark:text-gray-600" aria-hidden="true">.</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-lg leading-relaxed font-light">
-            I help creatives and service businesses attract, capture, and convert visitors into paying clients through high-converting websites and systems.
-          </p>
+            I help creatives and service-based businesses grow through high-converting websites and systems.          </p>
           <div className="flex flex-col gap-6 mt-2">
-            <div className="flex flex-wrap gap-4">
-              <NavLink to="/work" className="flex items-center gap-2 px-8 py-4 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-full font-medium text-lg hover:bg-black dark:hover:bg-gray-200 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
-                View Work <ArrowRight size={20} />
-              </NavLink>
-              <div className="flex flex-col items-center sm:items-start gap-1">
-                <NavLink to="/contact" className="px-8 py-4 bg-white dark:bg-gray-950 text-gray-900 dark:text-white border-2 border-gray-100 dark:border-gray-800 rounded-full font-medium text-lg hover:border-gray-200 dark:hover:border-gray-700 transition-all hover:bg-gray-50 dark:hover:bg-gray-900">
-                  Book a Call
+            <div className="flex flex-wrap items-start gap-4">
+              <div className="flex flex-col items-center gap-1.5">
+                <NavLink to="/contact" className="flex items-center gap-2 px-8 py-4 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-full font-medium text-lg hover:bg-black dark:hover:bg-gray-200 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                  Book a Call <ArrowRight size={20} />
                 </NavLink>
-                <span className="text-xs text-gray-500 dark:text-gray-400 font-medium">(Free 15-min discovery)</span>
+                <span className="text-xs text-gray-500 dark:text-gray-400 font-medium tracking-wide">(Free 15-min discovery)</span>
               </div>
+              <NavLink to="/work" className="px-8 py-4 bg-white dark:bg-gray-950 text-gray-900 dark:text-white border-2 border-gray-100 dark:border-gray-800 rounded-full font-medium text-lg hover:border-gray-200 dark:hover:border-gray-700 transition-all hover:bg-gray-50 dark:hover:bg-gray-900">
+                View Work
+              </NavLink>
             </div>
             <div className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400 font-medium">
               <div className="flex -space-x-2">
@@ -42,7 +41,7 @@ export default function Hero() {
                 <div className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 border-2 border-white dark:border-gray-950 flex items-center justify-center text-xs">🚀</div>
                 <div className="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 border-2 border-white dark:border-gray-950 flex items-center justify-center text-xs">💼</div>
               </div>
-              <p>Trusted by ambitious creatives and consultants</p>
+              <p>Trusted by 15+ ambitious businesses</p>
             </div>
           </div>
         </motion.div>
