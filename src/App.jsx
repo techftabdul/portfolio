@@ -12,6 +12,7 @@ const AboutPage = lazy(() => import('./pages/AboutPage'));
 const WorkPage = lazy(() => import('./pages/WorkPage'));
 const TestimonialsPage = lazy(() => import('./pages/TestimonialsPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -41,16 +42,16 @@ function App() {
       <Router>
         <div className="min-h-screen bg-gray-50 dark:bg-gray-950 selection:bg-gray-900 dark:selection:bg-white selection:text-white dark:selection:text-gray-900 font-sans text-gray-900 dark:text-gray-50 transition-colors duration-300 relative">
           <ScrollToTop />
-          
+
           {/* Scroll Progress Bar */}
           <motion.div
             className="fixed top-0 left-0 right-0 h-1 bg-gray-900 dark:bg-white origin-left z-[100]"
             style={{ scaleX }}
             aria-hidden="true"
           />
-          
+
           <Navigation />
-          
+
           <main id="main-content">
             <Suspense fallback={<PageLoader />}>
               <Routes>
@@ -59,10 +60,11 @@ function App() {
                 <Route path="/work" element={<WorkPage />} />
                 <Route path="/testimonials" element={<TestimonialsPage />} />
                 <Route path="/contact" element={<ContactPage />} />
+                <Route path="*" element={<NotFound />} />
               </Routes>
             </Suspense>
           </main>
-          
+
           <Footer />
           <FloatingWhatsApp />
         </div>
